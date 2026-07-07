@@ -1,0 +1,27 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', sans-serif; transition: background 0.3s, color 0.3s; min-height: 100vh; padding: 20px; }
+body.light { background: linear-gradient(135deg, #74b9ff, #a29bfe); color: #2d3436; }
+body.dark  { background: linear-gradient(135deg, #2d3436, #636e72); color: #dfe6e9; }
+.container { max-width: 700px; margin: auto; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+h1 { font-size: 2rem; }
+button { cursor: pointer; border: none; border-radius: 8px; padding: 8px 16px; font-size: 0.9rem; }
+#themeToggle { background: rgba(255,255,255,0.2); color: inherit; }
+.search-bar { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+#cityInput { flex: 1; padding: 10px 14px; border-radius: 8px; border: none; font-size: 1rem; min-width: 180px; }
+#searchBtn { background: #6c5ce7; color: #fff; }
+#geoBtn    { background: rgba(255,255,255,0.25); color: inherit; }
+#unitToggle { display: flex; gap: 8px; margin-bottom: 20px; }
+.unit-btn { background: rgba(255,255,255,0.2); color: inherit; }
+.unit-btn.active { background: #6c5ce7; color: #fff; }
+.card { background: rgba(255,255,255,0.25); backdrop-filter: blur(10px); border-radius: 16px; padding: 28px; margin-bottom: 20px; text-align: center; }
+#cityName { font-size: 1.8rem; font-weight: 700; margin-bottom: 6px; }
+#weatherDesc { font-size: 1rem; opacity: 0.8; margin-bottom: 10px; text-transform: capitalize; }
+#temp { font-size: 4rem; font-weight: 800; margin-bottom: 16px; }
+.details { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; font-size: 0.9rem; }
+.forecast-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 12px; }
+.forecast-item { background: rgba(255,255,255,0.2); border-radius: 12px; padding: 14px; text-align: center; font-size: 0.85rem; }
+.forecast-item .day { font-weight: 700; margin-bottom: 4px; }
+.forecast-item .f-temp { font-size: 1.2rem; font-weight: 800; }
+.error { color: #d63031; background: rgba(255,255,255,0.5); padding: 12px; border-radius: 8px; text-align: center; margin-top: 12px; }
+.hidden { display: none; }
